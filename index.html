@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>En Memoria de Tulio Edmundo Rosero Carapaz</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts para tipografía nostálgica y elegante -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables de paleta cálida conmemorativa */
+        :root {
+            --bg-cream: #f7f1e6;
+            --bg-parchment: #efe4d2;
+            --sepia-dark: #3d2c1e;
+            --sepia-medium: #6e523a;
+            --gold-accent: #a67c37;
+            --gold-light: #d4af37;
+        }
+
+        body {
+            background-color: var(--bg-cream);
+            background-image: 
+                radial-gradient(at 15% 15%, rgba(212, 175, 55, 0.08) 0px, transparent 50%),
+                radial-gradient(at 85% 85%, rgba(166, 124, 55, 0.09) 0px, transparent 50%),
+                url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+            color: var(--sepia-dark);
+            font-family: 'Lora', serif;
+            overflow-x: hidden;
+        }
+
+        .font-cursive {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .font-serif-title {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Estilo de tarjeta Polaroid con margen inferior blanco completamente limpio */
+        .polaroid-card {
+            background: #fffdf9;
+            padding: 14px 14px 44px 14px;
+            box-shadow: 
+                0 10px 25px -5px rgba(61, 44, 30, 0.18),
+                0 4px 10px -2px rgba(61, 44, 30, 0.1),
+                inset 0 0 20px rgba(239, 228, 210, 0.4);
+            border: 1px solid rgba(166, 124, 55, 0.25);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+        }
+
+        .polaroid-grid-item {
+            padding: 10px 10px 36px 10px;
+        }
+
+        .polaroid-grid-item:hover {
+            transform: translateY(-6px) scale(1.02) rotate(0deg) !important;
+            box-shadow: 0 20px 35px -10px rgba(61, 44, 30, 0.28);
+            z-index: 20;
+        }
+
+        /* Cinta adhesiva decorativa tipo scrapbook */
+        .washi-tape {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2deg);
+            width: 95px;
+            height: 24px;
+            background-color: rgba(226, 207, 177, 0.72);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            border-left: 1px dashed rgba(166, 124, 55, 0.35);
+            border-right: 1px dashed rgba(166, 124, 55, 0.35);
+            z-index: 15;
+        }
+
+        /* Animación suave de entrada de diapositiva */
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: scale(0.97) translateY(6px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .slide-animate {
+            animation: fadeSlide 0.5s ease forwards;
+        }
+
+        /* Barra de desplazamiento personalizada */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #efe4d2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b8955c;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="min-h-screen relative selection:bg-amber-200/60 selection:text-amber-950">
+
+    <!-- Ornamentos florales sutiles en las esquinas superiores -->
+    <svg class="fixed top-0 left-0 w-36 sm:w-52 h-auto text-[#a67c37]/25 pointer-events-none z-0" viewBox="0 0 200 200" fill="none">
+        <path d="M-10,180 C30,130 60,70 150,-10" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M40,120 C20,100 15,80 35,70 C50,85 45,105 40,120 Z" fill="currentColor"/>
+        <path d="M75,80 C55,60 50,40 70,30 C85,45 80,65 75,80 Z" fill="currentColor"/>
+        <path d="M55,100 C80,105 100,95 105,80 C85,75 68,85 55,100 Z" fill="currentColor"/>
+        <path d="M95,55 C120,60 140,50 145,35 C125,30 108,40 95,55 Z" fill="currentColor"/>
+        <circle cx="115" cy="25" r="4" fill="currentColor"/>
+        <circle cx="25" cy="145" r="3.5" fill="currentColor"/>
+    </svg>
+
+    <svg class="fixed top-0 right-0 w-36 sm:w-52 h-auto text-[#a67c37]/25 pointer-events-none z-0 transform scale-x-[-1]" viewBox="0 0 200 200" fill="none">
+        <path d="M-10,180 C30,130 60,70 150,-10" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M40,120 C20,100 15,80 35,70 C50,85 45,105 40,120 Z" fill="currentColor"/>
+        <path d="M75,80 C55,60 50,40 70,30 C85,45 80,65 75,80 Z" fill="currentColor"/>
+        <path d="M55,100 C80,105 100,95 105,80 C85,75 68,85 55,100 Z" fill="currentColor"/>
+        <path d="M95,55 C120,60 140,50 145,35 C125,30 108,40 95,55 Z" fill="currentColor"/>
+        <circle cx="115" cy="25" r="4" fill="currentColor"/>
+        <circle cx="25" cy="145" r="3.5" fill="currentColor"/>
+    </svg>
+
+    <!-- Contenedor Principal -->
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+        <!-- 1. Encabezado Conmemorativo -->
+        <header class="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+            <div class="inline-flex items-center justify-center gap-3 mb-2 text-[#a67c37]">
+                <span class="h-[1px] w-10 sm:w-16 bg-[#a67c37]/50"></span>
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+                </svg>
+                <span class="h-[1px] w-10 sm:w-16 bg-[#a67c37]/50"></span>
+            </div>
+            
+            <p class="font-cursive text-3xl sm:text-5xl text-[#9b702c] mb-1 tracking-wide">
+                En memoria de nuestro querido
+            </p>
+            
+            <h1 class="font-serif-title text-2xl sm:text-4xl md:text-5xl font-bold tracking-wider text-[#332215] uppercase leading-tight mb-5">
+                Tulio Edmundo Rosero Carapaz
+            </h1>
+
+            <div class="bg-[#fffdf9]/80 backdrop-blur-xs border border-[#a67c37]/25 rounded-2xl p-5 sm:p-6 shadow-sm">
+                <p class="text-base sm:text-lg italic text-[#523b28] leading-relaxed">
+                    “Tu partida nos deja un gran vacío, pero tu amor y tus recuerdos vivirán por siempre en nuestros corazones. Gracias por cada sonrisa, cada abrazo y tu inmensa sabiduría.”
+                </p>
+                <p class="font-cursive text-2xl sm:text-3xl text-[#9b702c] mt-2">
+                    Siempre con nosotros
+                </p>
+            </div>
+        </header>
+
+        <!-- 4. Único botón de control: Reproducir / Pausar carrusel -->
+        <div class="flex items-center justify-center mb-8">
+            <button id="autoplayBtn" onclick="toggleAutoplay()" 
+                class="flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#3d2c1e] text-[#f7f1e6] hover:bg-[#543d2a] transition shadow-md text-sm sm:text-base font-medium cursor-pointer">
+                <span id="autoplayIcon">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/></svg>
+                </span>
+                <span id="autoplayText">Reproducir carrusel</span>
+            </button>
+        </div>
+
+        <!-- 2. CARRUSEL INTERACTIVO PRINCIPAL (46 fotos: 1.jpg a 46.jpg + 1 video: 1.mp4) -->
+        <section aria-label="Carrusel de recuerdos" class="mb-14">
+            <div class="relative max-w-4xl mx-auto">
+                
+                <!-- Barra de progreso superior del carrusel -->
+                <div class="w-full h-1.5 bg-[#e3d5be] rounded-full overflow-hidden mb-5">
+                    <div id="progressBar" class="h-full bg-[#a67c37] transition-all duration-300" style="width: 2.13%;"></div>
+                </div>
+
+                <!-- Contenedor del marco Polaroid activo -->
+                <div id="carouselTouchArea" class="relative flex items-center justify-center px-2 sm:px-12">
+                    
+                    <!-- Botón Anterior -->
+                    <button onclick="prevSlide()" aria-label="Recuerdo anterior"
+                        class="absolute left-0 sm:left-2 z-20 p-3 rounded-full bg-[#fffdf9]/95 hover:bg-white text-[#3d2c1e] border border-[#a67c37]/30 shadow-md transition hover:scale-105 cursor-pointer">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/>
+                        </svg>
+                    </button>
+
+                    <!-- Tarjeta Polaroid Principal (margen inferior blanco limpio sin textos ni descripciones) -->
+                    <div id="mainPolaroid" class="polaroid-card relative w-full max-w-xl rounded-sm slide-animate">
+                        <div class="washi-tape"></div>
+                        
+                        <!-- Contenedor de Imagen o Video -->
+                        <div id="carouselMediaBox" class="relative w-full h-[350px] sm:h-[450px] bg-[#f4ede0] overflow-hidden rounded-xs flex items-center justify-center border border-[#e5d8c3]">
+                            <img id="carouselImg" src="1.jpg" alt="" 
+                                 class="max-h-full max-w-full object-contain transition-opacity duration-300 cursor-zoom-in"
+                                 onclick="openLightbox(currentIndex)">
+                            
+                            <video id="carouselVideo" src="1.mp4" controls playsinline preload="metadata"
+                                   class="hidden w-full h-full object-contain bg-black">
+                                Tu navegador no soporta la reproducción de video.
+                            </video>
+                        </div>
+
+                        <!-- 3. Espacio inferior blanco estilo Polaroid completamente limpio -->
+                        <div class="mt-3 pt-1 min-h-[34px]"></div>
+                    </div>
+
+                    <!-- Botón Siguiente -->
+                    <button onclick="nextSlide()" aria-label="Siguiente recuerdo"
+                        class="absolute right-0 sm:right-2 z-20 p-3 rounded-full bg-[#fffdf9]/95 hover:bg-white text-[#3d2c1e] border border-[#a67c37]/30 shadow-md transition hover:scale-105 cursor-pointer">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Indicador discreto fuera de la Polaroid -->
+                <div class="mt-4 flex items-center justify-center gap-3 text-xs sm:text-sm text-[#7c6148]">
+                    <span id="slideCounter" class="font-medium tracking-wide">Foto 1 de 46</span>
+                    <span id="zoomSeparator">•</span>
+                    <button id="zoomTriggerBtn" onclick="openLightbox(currentIndex)" class="underline hover:text-[#3d2c1e] cursor-pointer">
+                        Ampliar
+                    </button>
+                </div>
+
+                <!-- Tira de miniaturas deslizables -->
+                <div class="mt-4">
+                    <div id="thumbnailsStrip" class="flex items-center gap-2.5 overflow-x-auto py-3 px-2 justify-start">
+                        <!-- Miniaturas generadas por JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separador ornamental -->
+        <div class="flex items-center justify-center gap-4 my-10 text-[#a67c37]/60">
+            <span class="h-[1px] flex-1 max-w-[140px] bg-[#a67c37]/30"></span>
+            <span class="font-cursive text-2xl sm:text-3xl text-[#8c6428]">Muro de Recuerdos</span>
+            <span class="h-[1px] flex-1 max-w-[140px] bg-[#a67c37]/30"></span>
+        </div>
+
+        <!-- 5. MURO / GALERÍA EN CUADRÍCULA CON LAS 46 FOTOS Y EL VIDEO 1.mp4 -->
+        <section aria-label="Galería de fotografías y video">
+            <div id="collageGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5 sm:gap-6 px-1">
+                <!-- Tarjetas generadas dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Dedicatoria inferior conmemorativa -->
+        <footer class="mt-16 pt-8 border-t border-[#a67c37]/25 text-center text-[#6e523a] pb-6">
+            <p class="font-cursive text-3xl text-[#9b702c] mb-1">Descansa en paz, querido Tulio Edmundo</p>
+            <p class="text-xs sm:text-sm tracking-wide">Tu legado de amor y familia permanecerá intacto por generaciones.</p>
+        </footer>
+    </div>
+
+    <!-- MODAL LIGHTBOX PARA VER FOTO O VIDEO EN PANTALLA COMPLETA -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-[#1f160f]/92 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightboxOnBackdrop(event)">
+        <div class="relative max-w-4xl w-full flex flex-col items-center">
+            <!-- Barra superior del Lightbox con botón cerrar -->
+            <div class="w-full flex items-center justify-end mb-3 px-1">
+                <button onclick="closeLightbox()" aria-label="Cerrar vista ampliada"
+                    class="p-2.5 rounded-full bg-white/15 hover:bg-white/25 text-[#f7f1e6] transition cursor-pointer">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Contenido ampliado con margen Polaroid blanco limpio -->
+            <div class="relative bg-[#fffdf9] p-3 sm:p-4 pb-10 sm:pb-12 rounded-sm shadow-2xl max-h-[82vh] flex flex-col items-center">
+                <img id="lightboxImg" src="" alt="" class="max-h-[68vh] w-auto object-contain rounded-xs">
+                <video id="lightboxVideo" src="1.mp4" controls playsinline preload="metadata"
+                       class="hidden max-h-[68vh] w-auto max-w-full object-contain bg-black rounded-xs">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+
+            <!-- Controles dentro del Lightbox -->
+            <div class="flex items-center gap-6 mt-4">
+                <button onclick="lightboxNav(-1)" class="px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 text-[#f7f1e6] text-sm cursor-pointer">
+                    ← Anterior
+                </button>
+                <span id="lightboxCounter" class="text-xs text-[#e5d8c3]"></span>
+                <button onclick="lightboxNav(1)" class="px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 text-[#f7f1e6] text-sm cursor-pointer">
+                    Siguiente →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Construcción ordenada de las 46 fotografías (1.jpg a 46.jpg) más el video (1.mp4)
+        const TOTAL_PHOTOS = 46;
+        const mediaItems = [
+            ...Array.from({ length: TOTAL_PHOTOS }, (_, i) => ({
+                type: 'image',
+                src: `${i + 1}.jpg`
+            })),
+            {
+                type: 'video',
+                src: '1.mp4'
+            }
+        ];
+
+        // Respaldo discreto SVG solo en caso de abrir el archivo sin las imágenes locales en la misma carpeta
+        function createElegantFallbackSVG(filename) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 600 720">
+                <rect width="600" height="720" fill="#f4ede0"/>
+                <rect x="24" y="24" width="552" height="672" fill="none" stroke="#c8ad7f" stroke-width="2" stroke-dasharray="6 6"/>
+                <g transform="translate(300, 315)" fill="none" stroke="#9b702c" stroke-width="2.2">
+                    <rect x="-46" y="-34" width="92" height="68" rx="8"/>
+                    <circle cx="-18" cy="-10" r="8"/>
+                    <path d="M-38 24 L-12 -2 L8 14 L22 2 L38 24"/>
+                </g>
+                <text x="300" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#523b28">${filename}</text>
+                <text x="300" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#7c6148">Coloca ${filename} en la misma carpeta que index.html</text>
+            </svg>`;
+            return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+        }
+
+        let currentIndex = 0;
+        let autoplayInterval = null;
+        let lightboxIndex = 0;
+
+        // Referencias del DOM
+        const carouselImg = document.getElementById('carouselImg');
+        const carouselVideo = document.getElementById('carouselVideo');
+        const slideCounter = document.getElementById('slideCounter');
+        const zoomTriggerBtn = document.getElementById('zoomTriggerBtn');
+        const zoomSeparator = document.getElementById('zoomSeparator');
+        const progressBar = document.getElementById('progressBar');
+        const mainPolaroid = document.getElementById('mainPolaroid');
+        const thumbnailsStrip = document.getElementById('thumbnailsStrip');
+        const collageGrid = document.getElementById('collageGrid');
+
+        // Rotaciones sutiles para dar aspecto orgánico de álbum real
+        const subtleRotations = [-2, 1.5, -1, 2, -1.5, 1, -2.2, 1.8];
+
+        // Inicializar aplicación en modo solo lectura
+        function initAlbum() {
+            renderThumbnails();
+            renderCollageGrid();
+            updateCarousel(0, false);
+            setupTouchSwipe();
+            setupVideoListeners();
+        }
+
+        // Configurar pausa automática del carrusel al reproducir cualquiera de los videos
+        function setupVideoListeners() {
+            const allVideos = [
+                document.getElementById('carouselVideo'),
+                document.getElementById('lightboxVideo')
+            ];
+
+            allVideos.forEach((videoEl) => {
+                if (videoEl) {
+                    videoEl.addEventListener('play', () => {
+                        if (autoplayInterval) {
+                            toggleAutoplay(true);
+                        }
+                    });
+                }
+            });
+        }
+
+        // Actualizar el carrusel principal (imagen o video)
+        function updateCarousel(index, animate = true) {
+            currentIndex = (index + mediaItems.length) % mediaItems.length;
+            const item = mediaItems[currentIndex];
+
+            if (animate) {
+                mainPolaroid.classList.remove('slide-animate');
+                void mainPolaroid.offsetWidth;
+                mainPolaroid.classList.add('slide-animate');
+            }
+
+            // Pausar video del carrusel si se cambia de diapositiva
+            if (!carouselVideo.paused) {
+                carouselVideo.pause();
+            }
+
+            if (item.type === 'video') {
+                carouselImg.classList.add('hidden');
+                carouselVideo.classList.remove('hidden');
+                carouselVideo.src = item.src;
+                slideCounter.textContent = `Video (${currentIndex + 1} de ${mediaItems.length})`;
+                zoomTriggerBtn.textContent = 'Ampliar video';
+            } else {
+                carouselVideo.classList.add('hidden');
+                carouselImg.classList.remove('hidden');
+                carouselImg.onerror = () => {
+                    carouselImg.onerror = null;
+                    carouselImg.src = createElegantFallbackSVG(item.src);
+                };
+                carouselImg.src = item.src;
+                slideCounter.textContent = `Foto ${currentIndex + 1} de ${TOTAL_PHOTOS}`;
+                zoomTriggerBtn.textContent = 'Ampliar foto';
+            }
+
+            zoomSeparator.classList.remove('hidden');
+            zoomTriggerBtn.classList.remove('hidden');
+
+            const progressPercent = ((currentIndex + 1) / mediaItems.length) * 100;
+            progressBar.style.width = `${progressPercent}%`;
+
+            // Resaltar miniatura activa
+            const thumbs = thumbnailsStrip.querySelectorAll('button');
+            thumbs.forEach((btn, idx) => {
+                if (idx === currentIndex) {
+                    btn.classList.add('ring-2', 'ring-[#a67c37]', 'scale-105', 'opacity-100');
+                    btn.classList.remove('opacity-60');
+                    btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                } else {
+                    btn.classList.remove('ring-2', 'ring-[#a67c37]', 'scale-105', 'opacity-100');
+                    btn.classList.add('opacity-60');
+                }
+            });
+        }
+
+        function nextSlide() {
+            updateCarousel(currentIndex + 1);
+        }
+
+        function prevSlide() {
+            updateCarousel(currentIndex - 1);
+        }
+
+        // Renderizar tira de miniaturas (41 fotos + ícono de video al final)
+        function renderThumbnails() {
+            thumbnailsStrip.innerHTML = '';
+            mediaItems.forEach((item, index) => {
+                const btn = document.createElement('button');
+                btn.onclick = () => updateCarousel(index);
+                btn.className = 'relative flex-shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-md overflow-hidden border border-[#a67c37]/30 bg-[#efe4d2] transition-all duration-200 opacity-60 hover:opacity-100 cursor-pointer flex items-center justify-center';
+                btn.setAttribute('aria-label', item.type === 'video' ? 'Ver video' : `Ver foto ${index + 1}`);
+                
+                if (item.type === 'video') {
+                    btn.classList.add('bg-[#3d2c1e]', 'text-[#f7f1e6]');
+                    btn.innerHTML = `
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+                        </svg>
+                    `;
+                } else {
+                    const img = document.createElement('img');
+                    img.onerror = () => {
+                        img.onerror = null;
+                        img.src = createElegantFallbackSVG(item.src);
+                    };
+                    img.src = item.src;
+                    img.alt = '';
+                    img.className = 'w-full h-full object-cover';
+                    btn.appendChild(img);
+                }
+
+                thumbnailsStrip.appendChild(btn);
+            });
+        }
+
+        // Renderizar muro tipo collage Polaroid con margen inferior blanco limpio (41 fotos + video 1.mp4)
+        function renderCollageGrid() {
+            collageGrid.innerHTML = '';
+            mediaItems.forEach((item, index) => {
+                const rotation = subtleRotations[index % subtleRotations.length];
+                const card = document.createElement('div');
+                card.className = 'polaroid-card polaroid-grid-item relative rounded-sm cursor-pointer flex flex-col justify-between';
+                card.style.transform = `rotate(${rotation}deg)`;
+
+                const mediaWrapper = document.createElement('div');
+                mediaWrapper.className = 'relative w-full aspect-[4/5] bg-[#f4ede0] overflow-hidden rounded-xs border border-[#e5d8c3] flex items-center justify-center';
+
+                if (item.type === 'video') {
+                    card.classList.add('col-span-2', 'sm:col-span-2');
+                    mediaWrapper.className = 'relative w-full aspect-video bg-black overflow-hidden rounded-xs border border-[#e5d8c3] flex items-center justify-center';
+                    
+                    const videoEl = document.createElement('video');
+                    videoEl.src = item.src;
+                    videoEl.controls = true;
+                    videoEl.playsInline = true;
+                    videoEl.preload = 'metadata';
+                    videoEl.className = 'w-full h-full object-contain bg-black';
+                    videoEl.addEventListener('play', () => {
+                        if (autoplayInterval) {
+                            toggleAutoplay(true);
+                        }
+                    });
+                    mediaWrapper.appendChild(videoEl);
+                } else {
+                    card.onclick = () => openLightbox(index);
+                    const img = document.createElement('img');
+                    img.loading = 'lazy';
+                    img.alt = '';
+                    img.className = 'w-full h-full object-cover';
+                    img.onerror = () => {
+                        img.onerror = null;
+                        img.src = createElegantFallbackSVG(item.src);
+                    };
+                    img.src = item.src;
+                    mediaWrapper.appendChild(img);
+                }
+
+                // Espacio blanco inferior limpio estilo Polaroid sin texto
+                const whiteMargin = document.createElement('div');
+                whiteMargin.className = 'mt-2 min-h-[16px]';
+
+                card.appendChild(mediaWrapper);
+                card.appendChild(whiteMargin);
+                collageGrid.appendChild(card);
+            });
+        }
+
+        // Control único: Reproducir / Pausar carrusel
+        function toggleAutoplay(forcePause = false) {
+            const btnText = document.getElementById('autoplayText');
+            const btnIcon = document.getElementById('autoplayIcon');
+
+            if (autoplayInterval || forcePause) {
+                if (autoplayInterval) {
+                    clearInterval(autoplayInterval);
+                    autoplayInterval = null;
+                }
+                btnText.textContent = 'Reproducir carrusel';
+                btnIcon.innerHTML = `<svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/></svg>`;
+            } else {
+                // Si el video estaba sonando, pausarlo antes de iniciar el carrusel automático
+                if (!carouselVideo.paused) {
+                    carouselVideo.pause();
+                }
+                autoplayInterval = setInterval(nextSlide, 4000);
+                btnText.textContent = 'Pausar carrusel';
+                btnIcon.innerHTML = `<svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M5.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75A.75.75 0 007.25 3h-1.5zM12.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75a.75.75 0 00-.75-.75h-1.5z"/></svg>`;
+            }
+        }
+
+        // Funciones del Lightbox (pantalla completa)
+        function openLightbox(index) {
+            lightboxIndex = index;
+            updateLightbox();
+            document.getElementById('lightboxModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lbVideo = document.getElementById('lightboxVideo');
+            if (lbVideo && !lbVideo.paused) {
+                lbVideo.pause();
+            }
+            document.getElementById('lightboxModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function closeLightboxOnBackdrop(event) {
+            if (event.target.id === 'lightboxModal') {
+                closeLightbox();
+            }
+        }
+
+        function lightboxNav(direction) {
+            lightboxIndex = (lightboxIndex + direction + mediaItems.length) % mediaItems.length;
+            updateLightbox();
+            updateCarousel(lightboxIndex, false);
+        }
+
+        function updateLightbox() {
+            const item = mediaItems[lightboxIndex];
+            const lbImg = document.getElementById('lightboxImg');
+            const lbVideo = document.getElementById('lightboxVideo');
+
+            if (!lbVideo.paused) {
+                lbVideo.pause();
+            }
+
+            if (item.type === 'video') {
+                lbImg.classList.add('hidden');
+                lbVideo.classList.remove('hidden');
+                lbVideo.src = item.src;
+            } else {
+                lbVideo.classList.add('hidden');
+                lbImg.classList.remove('hidden');
+                lbImg.onerror = () => {
+                    lbImg.onerror = null;
+                    lbImg.src = createElegantFallbackSVG(item.src);
+                };
+                lbImg.src = item.src;
+            }
+
+            document.getElementById('lightboxCounter').textContent = `${lightboxIndex + 1} / ${mediaItems.length}`;
+        }
+
+        // Navegación con teclado
+        document.addEventListener('keydown', (e) => {
+            const isLightboxOpen = !document.getElementById('lightboxModal').classList.contains('hidden');
+
+            if (e.key === 'Escape' && isLightboxOpen) {
+                closeLightbox();
+                return;
+            }
+
+            if (e.key === 'ArrowRight') {
+                isLightboxOpen ? lightboxNav(1) : nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                isLightboxOpen ? lightboxNav(-1) : prevSlide();
+            }
+        });
+
+        // Soporte táctil (deslizar en móviles)
+        function setupTouchSwipe() {
+            const touchArea = document.getElementById('carouselTouchArea');
+            let touchStartX = 0;
+
+            touchArea.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+
+            touchArea.addEventListener('touchend', (e) => {
+                const touchEndX = e.changedTouches[0].screenX;
+                const diff = touchStartX - touchEndX;
+                if (Math.abs(diff) > 45) {
+                    diff > 0 ? nextSlide() : prevSlide();
+                }
+            }, { passive: true });
+        }
+
+        // Iniciar al cargar la página
+        window.addEventListener('DOMContentLoaded', initAlbum);
+    </script>
+</body>
+</html>
